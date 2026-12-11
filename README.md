@@ -1,5 +1,9 @@
 # 📚 Kashipur Library Website
 
+<p align="center">
+  <strong>Responsive library website built with HTML, CSS, and JavaScript</strong>
+</p>
+
 A responsive website project created to present a local library online and make essential information easier for visitors to find.
 
 ## Live website
